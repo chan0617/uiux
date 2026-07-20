@@ -1,21 +1,29 @@
+@font-face {
+  font-family: 'Pretendard Variable';
+  src: url('/fonts/PretendardVariable.ttf') format('truetype');
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  --bg: #0a0e1a;
-  --bg-elevated: #101528;
-  --glass: rgba(25, 33, 52, 0.5);
-  --glass-border: rgba(148, 163, 184, 0.14);
-  --fg: #f2f4f9;
-  --muted: #94a3b8;
-  --muted-2: #64748b;
-  --primary: #3b82f6;
-  --primary-soft: rgba(59, 130, 246, 0.35);
-  --primary-deep: #1e40af;
-  --border: rgba(255, 255, 255, 0.08);
+  --bg: #ffffff;
+  --bg-alt: #f4f6fb;
+  --navy: #10173a;
+  --navy-2: #1b2a6b;
+  --navy-3: #2b3e9c;
+  --blue: #2f5dff;
+  --blue-soft: rgba(47, 93, 255, 0.12);
+  --fg: #11162b;
+  --muted: #5b6472;
+  --muted-2: #8891a0;
+  --border: #e5e8f0;
+  --card: #ffffff;
+  --card-shadow: 0 24px 48px -28px rgba(16, 23, 58, 0.22);
 
-  --serif: 'Noto Serif KR', serif;
-  --accent-serif: 'Instrument Serif', serif;
-  --sans: 'IBM Plex Sans KR', system-ui, sans-serif;
+  --sans: 'Pretendard Variable', 'Pretendard', system-ui, sans-serif;
 
-  color-scheme: dark;
+  color-scheme: light;
   color: var(--fg);
   background: var(--bg);
   font: 16px/1.6 var(--sans);
@@ -42,10 +50,11 @@ body {
 h1,
 h2,
 h3 {
-  font-family: var(--serif);
-  color: var(--fg);
+  font-family: var(--sans);
+  color: var(--navy);
   margin: 0;
-  font-weight: 600;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 p {
@@ -57,11 +66,12 @@ a {
 }
 
 .eyebrow {
-  font-family: var(--accent-serif);
-  font-style: italic;
-  color: var(--primary);
-  font-size: 1.05rem;
-  letter-spacing: 0.02em;
+  font-family: var(--sans);
+  font-weight: 600;
+  color: var(--blue);
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
 .container {
@@ -78,6 +88,6 @@ a {
 }
 
 ::selection {
-  background: var(--primary-soft);
-  color: var(--fg);
+  background: var(--blue-soft);
+  color: var(--navy);
 }

@@ -3,7 +3,7 @@ import { motion } from 'motion/react'
 const SPECS = [
   { label: '분야', value: 'Brand Identity · UI/UX Design · Data Visualization' },
   { label: '도구', value: 'Figma · Illustrator · Photoshop · Power BI · After Effects' },
-  { label: '상태', value: '신규 프로젝트 문의 가능' },
+  { label: '상태', value: '구직 중 · 즉시 합류 가능' },
 ]
 
 export default function About() {
