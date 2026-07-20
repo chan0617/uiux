@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="10" fill="#ffffff" />
+  <path d="M0 10a10 10 0 0 1 10-10h38v48H0z" fill="#10173a" />
+  <text x="17" y="31" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="20" fill="#ffffff">C</text>
+</svg>
