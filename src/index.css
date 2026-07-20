@@ -1,0 +1,83 @@
+:root {
+  --bg: #0a0e1a;
+  --bg-elevated: #101528;
+  --glass: rgba(25, 33, 52, 0.5);
+  --glass-border: rgba(148, 163, 184, 0.14);
+  --fg: #f2f4f9;
+  --muted: #94a3b8;
+  --muted-2: #64748b;
+  --primary: #3b82f6;
+  --primary-soft: rgba(59, 130, 246, 0.35);
+  --primary-deep: #1e40af;
+  --border: rgba(255, 255, 255, 0.08);
+
+  --serif: 'Noto Serif KR', serif;
+  --accent-serif: 'Instrument Serif', serif;
+  --sans: 'IBM Plex Sans KR', system-ui, sans-serif;
+
+  color-scheme: dark;
+  color: var(--fg);
+  background: var(--bg);
+  font: 16px/1.6 var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  color: var(--fg);
+  margin: 0;
+  font-weight: 600;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+.eyebrow {
+  font-family: var(--accent-serif);
+  font-style: italic;
+  color: var(--primary);
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+
+@media (max-width: 720px) {
+  .container {
+    padding-inline: 20px;
+  }
+}
+
+::selection {
+  background: var(--primary-soft);
+  color: var(--fg);
+}
